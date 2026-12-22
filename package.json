@@ -1,0 +1,7 @@
+{
+  "name": "alto-house-3d",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir dist && cp -r index.html app.js model draco dist/"
+  }
+}
